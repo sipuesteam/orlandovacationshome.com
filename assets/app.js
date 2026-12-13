@@ -1423,7 +1423,10 @@
       installBtns.forEach(function (b) { b.hidden = true; });
       showToast(document.documentElement.lang === 'pt-BR' ? 'App instalado' : document.documentElement.lang === 'es' ? 'App instalada' : 'App installed');
     });
-    if (isIOS && !isStandalone) showInstallBtns();
+    /* Always offer install (unless standalone/dismissed): Chrome's
+       beforeinstallprompt is engagement-gated and may never fire on a
+       first visit; the click handler falls back to menu instructions. */
+    showInstallBtns();
     installBtns.forEach(function (btn) {
       btn.addEventListener('click', function () {
         if (deferredPrompt) {

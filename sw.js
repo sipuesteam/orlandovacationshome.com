@@ -7,7 +7,7 @@
  * Bump CACHE_VERSION on every deploy that changes cached assets.
  */
 'use strict';
-var CACHE_VERSION = 'ovh-v8-2026-12-13';
+var CACHE_VERSION = 'ovh-v9-2026-12-13';
 var SHELL_CACHE = CACHE_VERSION + '-shell';
 var IMAGE_CACHE = CACHE_VERSION + '-images';
 var OFFLINE_URL = 'offline.html';
