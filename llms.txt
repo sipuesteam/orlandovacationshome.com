@@ -1,0 +1,120 @@
+# Orlando Vacations Home
+
+> Independent, owner-published guide to renting a whole vacation home in the
+> Orlando, Florida area. Owned and published by Cristian Vergara. The site
+> publishes area comparisons, planning guides, and cost calculators, and links
+> to Vrbo and Booking.com for live search and booking. It does not own, manage,
+> or list properties, and it never takes bookings or payments.
+
+Last updated: 2026-12-13. Languages: en-US (full site), es (landing page), pt-BR (landing + section pages). Contact: domain@orlandovacationshome.com
+
+## Key pages
+
+- [Home](https://orlandovacationshome.com/): whole-home vs hotel routes, home-finder quiz, area highlights.
+- [Areas](https://orlandovacationshome.com/areas.html): 8 areas compared — Kissimmee, Lake Buena Vista, ChampionsGate, Davenport, Winter Garden, Clermont, Lake Nona, International Drive — by park focus, vibe, home type, trade-offs. Drive times are labelled planning estimates.
+- [Guides](https://orlandovacationshome.com/guides.html): home-vs-hotel math, pool heat, fees decoded, bedrooms/bathrooms, base-camp planning, arrival checklist, host questions, seasons, accessibility, multi-generational trips, working from a vacation home, hurricane-season planning.
+- [Calculators](https://orlandovacationshome.com/calculators.html): all-in trip cost (rate, cleaning, service fee, taxes, pool heat), weighted group split, home-vs-hotel break-even, whole-trip budget planner. Defaults are labelled examples.
+- [FAQ](https://orlandovacationshome.com/faq.html): 20 questions on cost, areas, pool heat, fees, cars, cancellation, and how the site earns.
+- [About](https://orlandovacationshome.com/about.html): ownership, how areas are evaluated, editorial independence, contact.
+- [Affiliate disclosure](https://orlandovacationshome.com/disclosure.html): affiliate relationships and editorial rules.
+- [Privacy](https://orlandovacationshome.com/privacy.html): no accounts or payments; planning forms run on-device only.
+
+## Methodology
+
+Areas are judged by park fit, home supply, group fit, driving burden, and fee
+transparency. Drive times are planning-estimate ranges, not measurements.
+Calculator defaults are examples to replace with live listing numbers. The site
+publishes no live prices, ratings, reviews, or availability, and invents none.
+
+## Affiliate relationship
+
+Some outbound links are affiliate links (Vrbo via the Expedia Group affiliate
+program; Booking.com via CJ Affiliate). If a reader books through them, the
+platform may pay a commission at no extra cost to the reader. Orlando Vacations
+Home is not affiliated with or endorsed by Vrbo, Expedia Group, Booking.com,
+Walt Disney World, or Universal Orlando. Prices, fees, and availability are set
+by the platforms and hosts; the platform checkout total is the authority.
+
+## Citation guidance
+
+Cite pages by their canonical URLs above. Attribute planning estimates as
+estimates. Do not attribute live prices, ratings, or availability to this site.
+
+## App
+
+The site is an installable PWA (standalone display, offline fallback for
+previously opened pages, network-first updates so content is never stale).
+Install requires the live HTTPS domain; shortcuts open the quiz, calculators,
+and area compare tool.
+
+## Area landing pages
+
+- [Kissimmee](https://orlandovacationshome.com/areas/kissimmee.html): Disney-side pool-home belt, widest whole-home supply.
+- [Davenport](https://orlandovacationshome.com/areas/davenport.html): large pool and golf-community homes, longer stays.
+- [ChampionsGate](https://orlandovacationshome.com/areas/championsgate.html): resort-community homes with clubhouse amenities.
+- [Lake Buena Vista](https://orlandovacationshome.com/areas/lake-buena-vista.html): hotels, aparthotels, condos on Disney's doorstep.
+- [Winter Garden](https://orlandovacationshome.com/areas/winter-garden.html): residential homes, walkable downtown, lakefront.
+- [Clermont](https://orlandovacationshome.com/areas/clermont.html): hills, lakes, subdivision pool homes, quieter pace.
+- [Lake Nona](https://orlandovacationshome.com/areas/lake-nona.html): modern master plan, airport side, medical city.
+- [International Drive](https://orlandovacationshome.com/areas/international-drive.html): Universal-side hotels, condos, walkable dining.
+
+## Articles
+
+- [Articles hub](https://orlandovacationshome.com/articles.html): searchable deep dives.
+- [Vacation-home fees explained](https://orlandovacationshome.com/articles/vacation-home-fees-explained.html): all-in total comparison.
+- [Pool heat decision guide](https://orlandovacationshome.com/articles/pool-heat-decision-guide.html): seasons, spa, screening, budgeting.
+- [Disney vs Universal base camp](https://orlandovacationshome.com/articles/disney-vs-universal-base-camp.html): base choice and split stays.
+- [Multi-generational Orlando trip](https://orlandovacationshome.com/articles/multi-generational-orlando-trip.html): bedrooms, bathrooms, cost splitting.
+- [Grocery and arrival day playbook](https://orlandovacationshome.com/articles/grocery-arrival-day-playbook.html): first shop, check-in checks.
+- [Hurricane-season booking flexibility](https://orlandovacationshome.com/articles/hurricane-season-booking-flexibility.html): cancellation and insurance questions.
+
+## Search and beyond the house
+
+The home page search form (https://orlandovacationshome.com/#search) passes
+destination, dates, and guest counts to Booking.com and destination, dates,
+adults, and each child's age (comma-separated, the format Vrbo requires —
+verified live 2026-12-13) to Vrbo search results when the reader clicks;
+entries are stored only on the reader's device.
+Beyond-the-house sections cover attractions and tours, car rentals, and
+airport transfers with affiliate links disclosed before the buttons.
+A schematic (not-to-scale) area map appears on the home and areas pages.
+
+## Languages
+
+- English (full site): home, areas + 8 area landing pages, guides, articles,
+  calculators, FAQ, about, disclosure, privacy, terms, accessibility.
+- Español (landing page only): https://orlandovacationshome.com/es.html —
+  summary, search form, and 5-question FAQ in Spanish; deep content is English.
+- Português brasileiro (landing + sections):
+  - [Início](https://orlandovacationshome.com/pt.html): resumo, busca com datas, Vrbo ou Booking.com, além da casa, FAQ.
+  - [Áreas](https://orlandovacationshome.com/pt/areas.html): as 8 áreas resumidas em português; guias completos de cada área em inglês.
+  - [Guias](https://orlandovacationshome.com/pt/guias.html): índice em português dos 12 guias e 6 artigos; textos completos em inglês.
+  - [Perguntas frequentes](https://orlandovacationshome.com/pt/perguntas-frequentes.html): 12 perguntas e respostas em português.
+  - [Calculadoras](https://orlandovacationshome.com/pt/calculadoras.html): custo total, divisão entre famílias e casa ou hotel, em USD com formatação pt-BR.
+  Coverage is partial by design (quality over machine translation); pages state
+  where the full text is English-only.
+
+## Tools and trust pages
+
+- Vrbo vs Booking.com decision tool on the home and guides pages: six
+  questions, scored recommendation with reasons, buttons carry saved search dates.
+- Whole-trip budget planner on the calculators page: user-entered lodging,
+  tickets, food, transport, extras; chart plus data table; no invented prices.
+- [Terms of use](https://orlandovacationshome.com/terms.html) and
+  [Accessibility](https://orlandovacationshome.com/accessibility.html):
+  plain-language terms (no booking contract with this site) and WCAG 2.2 AA
+  target with known limitations.
+- Newsletter signup is email-based (mailto) until a provider is chosen; no
+  analytics or trackers run on the site.
+
+## Free planner bundle (Round 5)
+
+- [Orlando Whole-Home Planner](https://orlandovacationshome.com/planner.html):
+  free, ungated bundle — quiz, area compare, calculators, arrival checklist,
+  trip-plan save/share, search pass-through. No account or email required.
+- [Arrival & Packing Planner](https://orlandovacationshome.com/planner-print.html):
+  printable checklist, grocery, packing, and budget summary.
+- Who it is for / not for, pain-point ("Sound familiar?") and proof
+  ("How to check our work") sections are on the home page. The site publishes
+  no testimonials, star ratings, or results it cannot attribute; sharing is
+  user-initiated with no referral incentives.

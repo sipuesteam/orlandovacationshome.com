@@ -1,0 +1,80 @@
+{
+ "name": "Orlando Vacations Home",
+ "short_name": "OrlandoHome",
+ "description": "Independent guide to Orlando whole vacation homes: 8 areas compared, cost calculators, home-finder quiz, planning guides.",
+ "start_url": "/?source=pwa",
+ "scope": "/",
+ "display": "standalone",
+ "orientation": "portrait-primary",
+ "theme_color": "#0b5563",
+ "background_color": "#fdf8f0",
+ "categories": [
+  "travel"
+ ],
+ "lang": "en",
+ "dir": "ltr",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "favicon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Home Finder quiz",
+   "short_name": "Quiz",
+   "url": "/#quiz",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "Cost calculators",
+   "short_name": "Calculators",
+   "url": "/calculators.html",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "Compare areas",
+   "short_name": "Areas",
+   "url": "/areas.html#compare-tool",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  }
+ ]
+}

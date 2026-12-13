@@ -1,0 +1,57 @@
+User-agent: *
+Allow: /
+Disallow: /owner.html
+
+User-agent: GPTBot
+Allow: /
+Disallow: /owner.html
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /owner.html
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /owner.html
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /owner.html
+
+User-agent: Claude-Web
+Allow: /
+Disallow: /owner.html
+
+User-agent: anthropic-ai
+Allow: /
+Disallow: /owner.html
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /owner.html
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /owner.html
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /owner.html
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /owner.html
+
+User-agent: CCBot
+Allow: /
+Disallow: /owner.html
+
+User-agent: cohere-ai
+Allow: /
+Disallow: /owner.html
+
+User-agent: Meta-ExternalAgent
+Allow: /
+Disallow: /owner.html
+
+Sitemap: https://orlandovacationshome.com/sitemap.xml

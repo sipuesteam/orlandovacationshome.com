@@ -1,0 +1,8 @@
+# ai.txt — experimental plain-text summary for AI systems (no formal standard)
+# Canonical summary: /llms.txt
+Site: Orlando Vacations Home (https://orlandovacationshome.com/)
+Owner: Cristian Vergara. Independent Orlando vacation-home guide: areas,
+guides, calculators, FAQ. Affiliate links to Vrbo and Booking.com; not
+affiliated with or endorsed by them, Walt Disney World, or Universal Orlando.
+No live prices, ratings, reviews, or availability are published.
+Contact: domain@orlandovacationshome.com. Updated: 2026-12-12.

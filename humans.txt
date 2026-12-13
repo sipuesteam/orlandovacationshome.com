@@ -1,0 +1,12 @@
+/* TEAM */
+Owner & publisher: Cristian Vergara
+Site: OrlandoVacationsHome.com
+Contact: domain@orlandovacationshome.com
+
+/* SITE */
+Last update: 2026-12-12
+Language: English (en-US)
+Standards: HTML5, CSS, vanilla JavaScript, schema.org JSON-LD
+Illustrations: original inline SVG, drawn for this site
+Content: 8 area landing pages, 6 articles, 12 guides, 20 FAQ
+App: installable PWA, network-first service worker, offline fallback
