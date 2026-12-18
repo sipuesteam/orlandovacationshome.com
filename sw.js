@@ -7,13 +7,13 @@
  * Bump CACHE_VERSION on every deploy that changes cached assets.
  */
 'use strict';
-var CACHE_VERSION = 'ovh-v9-2026-12-13';
+var CACHE_VERSION = 'ovh-v10-2026-12-18';
 var SHELL_CACHE = CACHE_VERSION + '-shell';
 var IMAGE_CACHE = CACHE_VERSION + '-images';
 var OFFLINE_URL = 'offline.html';
 /* owner.html is deliberately NOT precached: private owner checklist, network-only. */
 var PRECACHE = [
-  './', 'index.html', 'areas.html', 'articles.html', 'guides.html', 'calculators.html', 'faq.html', 'about.html', 'disclosure.html', 'privacy.html', 'es.html', 'pt.html', 'pt/areas.html', 'pt/guias.html', 'pt/perguntas-frequentes.html', 'pt/calculadoras.html', 'accessibility.html', 'terms.html', 'planner.html', 'planner-print.html', 'offline.html', 'areas/kissimmee.html', 'areas/davenport.html', 'areas/championsgate.html', 'areas/lake-buena-vista.html', 'areas/winter-garden.html', 'areas/clermont.html', 'areas/lake-nona.html', 'areas/international-drive.html', 'articles/vacation-home-fees-explained.html', 'articles/pool-heat-decision-guide.html', 'articles/disney-vs-universal-base-camp.html', 'articles/multi-generational-orlando-trip.html', 'articles/grocery-arrival-day-playbook.html', 'articles/hurricane-season-booking-flexibility.html', 'assets/styles.css', 'assets/theme.js', 'assets/app.js', 'assets/links.js', 'manifest.webmanifest', 'favicon.svg', 'icon-192.png', 'icon-512.png'
+  './', 'index.html', 'areas.html', 'articles.html', 'guides.html', 'calculators.html', 'faq.html', 'about.html', 'disclosure.html', 'privacy.html', 'es.html', 'pt.html', 'pt/areas.html', 'pt/guias.html', 'pt/perguntas-frequentes.html', 'pt/calculadoras.html', 'accessibility.html', 'terms.html', 'planner.html', 'planner-print.html', 'offline.html', 'areas/kissimmee.html', 'areas/davenport.html', 'areas/championsgate.html', 'areas/lake-buena-vista.html', 'areas/winter-garden.html', 'areas/clermont.html', 'areas/lake-nona.html', 'areas/international-drive.html', 'articles/vacation-home-fees-explained.html', 'articles/pool-heat-decision-guide.html', 'articles/disney-vs-universal-base-camp.html', 'articles/multi-generational-orlando-trip.html', 'articles/grocery-arrival-day-playbook.html', 'articles/hurricane-season-booking-flexibility.html', 'assets/styles.css', 'assets/theme.js', 'assets/app.js', '/assets/chat-widget.js?v=1', 'assets/links.js', 'manifest.webmanifest', 'favicon.svg', 'icon-192.png', 'icon-512.png'
 ];
 
 self.addEventListener('install', function (event) {
